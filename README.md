@@ -1,4 +1,4 @@
-# tenjin-sh
+# Tenjin
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,112 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-tenjin-sh is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://tenjin.sh/
+Tenjin provides a tool router for coding agents, enabling AI assistants to invoke external services without manual API key management. It offers a curated set of tools that agents can call on demand, handling tasks like generating audio, fetching data, or performing actions, with transparent pricing per call. The platform emphasizes privacy, masking secrets locally, and does not store user credentials. Tenjin aims to simplify agent development by abstracting tool integrations into a single, easy-to-use interface.
+
+**Areas:** AI · Tooling · Automation · Agent · Platform
+
+## Tenjin on APIs.io
+
+Everything profiled for Tenjin is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tenjin-sh/](https://apis.io/providers/tenjin-sh/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Tenjin API](https://apis.io/apis/tenjin-sh/tenjin-api/) — Tenjin API provides routing of tool calls via POST endpoints.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Tenjin Agentic Access](https://apis.io/agentic-access/tenjin-sh/tenjin-sh-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Tenjin API Rules](https://apis.io/rules/tenjin-sh/tenjin-sh-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Tenjin Domain Security](https://apis.io/security/tenjin-sh/tenjin-sh-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Tenjin Plans Pricing](https://apis.io/plans/tenjin-sh/tenjin-sh-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://tenjin.sh/)
+- [Documentation](https://tenjin.sh/guides)
+- [API reference](https://tenjin.sh/llms-full.txt)
+- [Terms of service](https://tenjin.sh/terms)
+- [Privacy policy](https://tenjin.sh/privacy)
+- [GitHub](https://github.com/BackTrackCo/tenjin-agent)
+
+## API Evangelist rating
+
+**Kin Score 30.6** — thin · rubric 0.29.0 · scored 2026-11-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 81.7 |
+| Contract quality | 0.0 |
+| Contract governance | 65.5 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 39.8 |
+| Access clarity | 32.3 |
+
+**Agent readiness 17.0** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+
+**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tenjin-sh/](https://apis.io/providers/tenjin-sh/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Tenjin: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/tenjin-sh/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
