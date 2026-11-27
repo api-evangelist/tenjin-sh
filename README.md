@@ -64,17 +64,21 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Tenjin provides a tool router for coding agents, enabling AI assistants to invoke external services without manual API key management. It offers a curated set of tools that agents can call on demand, handling tasks like generating audio, fetching data, or performing actions, with transparent pricing per call. The platform emphasizes privacy, masking secrets locally, and does not store user credentials. Tenjin aims to simplify agent development by abstracting tool integrations into a single, easy-to-use interface.
+Tenjin provides a tool router for coding agents, allowing AI assistants to access a curated set of external tools without needing API keys or manual MCP setup. It offers pay‑per‑use pricing for actions like generating audio, fetching data, or creating images, with costs as low as a few cents per call. The platform integrates with popular AI models such as Claude and Codex, and includes a marketplace of tools like ElevenLabs, CoinMarketCap, and Wolfram Alpha. Tenjin aims to simplify tool usage for agents, handling installation, budgeting, and routing automatically.
 
-**Areas:** AI · Tooling · Automation · Agent · Platform
+**Areas:** AI · ToolRouter · PayPerUse · Automation · CodingAgents
 
 ## Tenjin on APIs.io
 
 Everything profiled for Tenjin is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tenjin-sh/](https://apis.io/providers/tenjin-sh/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (5)
 
-- [Tenjin API](https://apis.io/apis/tenjin-sh/tenjin-api/) — Tenjin API provides routing of tool calls via POST endpoints.
+- [Tenjin Docs Lookup API](https://apis.io/apis/tenjin-sh/tenjin-sh-docs-lookup-api/) — The Docs Lookup API from Tenjin — 1 operation(s) for docs lookup.
+- [Tenjin Feedback API](https://apis.io/apis/tenjin-sh/tenjin-sh-feedback-api/) — The Feedback API from Tenjin — 1 operation(s) for feedback.
+- [Tenjin Health API](https://apis.io/apis/tenjin-sh/tenjin-sh-health-api/) — The Health API from Tenjin — 1 operation(s) for health.
+- [Tenjin Phone Lookup API](https://apis.io/apis/tenjin-sh/tenjin-sh-phone-lookup-api/) — The Phone Lookup API from Tenjin — 1 operation(s) for phone lookup.
+- [Tenjin X402 Router API](https://apis.io/apis/tenjin-sh/tenjin-sh-x402-router-api/) — The X402 Router API from Tenjin — 2 operation(s) for x402 router.
 
 ### Published properties
 
@@ -85,6 +89,23 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Tenjin Agentic Access](https://apis.io/agentic-access/tenjin-sh/tenjin-sh-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [PhoneLookupResult](https://apis.io/schemas/tenjin-sh/tenjin-sh-phone-lookup-result/)
+- [RouterHookResponse](https://apis.io/schemas/tenjin-sh/tenjin-sh-router-hook-response/)
+- [RouterIdentitiesResponse](https://apis.io/schemas/tenjin-sh/tenjin-sh-router-identities-response/)
+- [RouterLookupResponse](https://apis.io/schemas/tenjin-sh/tenjin-sh-router-lookup-response/)
+- [RouterPaidRequest](https://apis.io/schemas/tenjin-sh/tenjin-sh-router-paid-request/)
+- [RouterRequest](https://apis.io/schemas/tenjin-sh/tenjin-sh-router-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Tenjin Sh Context](https://apis.io/jsonld/tenjin-sh/tenjin-sh-context/)
 
 #### Governance rules (1)
 
@@ -97,12 +118,6 @@ Spectral rulesets for the provider's contracts.
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Tenjin Domain Security](https://apis.io/security/tenjin-sh/tenjin-sh-domain-security/)
-
-#### Plans and pricing (1)
-
-Published plans, tiers and prices.
-
-- [Tenjin Plans Pricing](https://apis.io/plans/tenjin-sh/tenjin-sh-plans-pricing/)
 
 ## Where to find this API
 
@@ -117,34 +132,34 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 30.6** — thin · rubric 0.29.0 · scored 2026-11-26
+**Kin Score 39.8** — developing · rubric 0.28.0 · scored 2026-11-27
 
 | Facet | Score |
 |---|---|
-| Discoverability | 81.7 |
-| Contract quality | 0.0 |
-| Contract governance | 65.5 |
+| Discoverability | 76.8 |
+| Contract quality | 58.1 |
+| Contract governance | 79.1 |
 | Operational transparency | 4.8 |
-| Developer ergonomics | 39.8 |
-| Access clarity | 32.3 |
+| Developer ergonomics | 23.1 |
+| Access clarity | 17.0 |
 
-**Agent readiness 17.0** — agent-aware
+**Agent readiness 43.2** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
-| Spec Presence | — |
+| Spec Presence | yes |
 | Agentic Access | unknown |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | — |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | — |
-| Rate Limit Signal | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | verified |
 | Event Surface Described | — |
 | Agent Skills | unknown |
 | Well Known Catalog | yes |
-| Consent Identity | signal |
+| Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
@@ -152,11 +167,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | na |
+| Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | yes |
 
 **Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
 
